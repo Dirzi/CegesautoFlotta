@@ -33,7 +33,7 @@ namespace CegautokAPI.Controllers
                 }
             }
         }
-        [HttpGet("GetById")]
+        [HttpGet("GetById/{id}")]
         public IActionResult GetById(int id)
         {
             using (var context = new FlottaContext())
